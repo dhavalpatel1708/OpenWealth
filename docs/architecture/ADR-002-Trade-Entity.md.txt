@@ -1,0 +1,28 @@
+# ADR-002 - Trade instead of Transaction
+
+## Status
+
+Accepted
+
+## Context
+
+The word Transaction is too generic.
+
+It could represent:
+
+- Cash Transaction
+- Login Transaction
+- Audit Transaction
+- Trade Transaction
+
+## Decision
+
+Use Trade instead of Transaction.
+
+## Consequences
+
+Advantages
+
+- Financial domain terminology
+- Easier to understand
+- Less ambiguity

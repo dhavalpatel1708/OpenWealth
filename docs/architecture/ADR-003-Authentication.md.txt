@@ -1,0 +1,5 @@
+ADR-003
+Email Login
+
+Reason:
+Simpler authentication and no need for a separate username.

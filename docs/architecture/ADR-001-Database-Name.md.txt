@@ -1,0 +1,32 @@
+# ADR-001 - Database Name
+
+## Status
+
+Accepted
+
+## Date
+
+2026-07-13
+
+## Context
+
+The project required a database name that would remain consistent
+across development, testing, production and documentation.
+
+## Decision
+
+The database name will be:
+
+OpenWealthDB
+
+## Consequences
+
+Advantages
+
+- Consistent naming
+- Easy to identify
+- Matches product branding
+
+Disadvantages
+
+- If the product name changes, the database name may also need to change.
