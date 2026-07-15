@@ -1,0 +1,6 @@
+@OpenWealth.API_HostAddress = http://localhost:5043
+
+GET {{OpenWealth.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
